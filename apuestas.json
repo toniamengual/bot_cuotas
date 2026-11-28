@@ -4852,7 +4852,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.2872439038267657
+    "cierre_prob": 0.28708686338314315
    }
   ]
  },
@@ -4933,7 +4933,7 @@
     "prob": 0.259336683592694,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.26269228928579924
+    "cierre_prob": 0.2630059995139983
    }
   ]
  },
@@ -4960,7 +4960,7 @@
     "prob": 0.2461394058879774,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.2532576632454927
+    "cierre_prob": 0.25523917496494686
    }
   ]
  },
@@ -4987,7 +4987,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.2872439038267657
+    "cierre_prob": 0.28708686338314315
    }
   ]
  },
@@ -5257,7 +5257,7 @@
     "prob": 0.25884623919061966,
     "commence": 1795969800.0,
     "resultado": null,
-    "cierre_prob": 0.26330050208098066
+    "cierre_prob": 0.25360329730150005
    }
   ]
  },
@@ -5338,7 +5338,7 @@
     "prob": 0.3961133968867205,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.41007016189610535
+    "cierre_prob": 0.43269859231490415
    }
   ]
  },
@@ -5446,7 +5446,7 @@
     "prob": 0.406064362736101,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.41007016189610535
+    "cierre_prob": 0.43269859231490415
    }
   ]
  },
@@ -5458,8 +5458,8 @@
   "prob": 0.5875987272677373,
   "edge": 3.4173759991217745,
   "stake": 11.24,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 8.54,
   "patas": [
    {
     "id": "c836236766f7859e3c1d61caa581abe1",
@@ -5472,7 +5472,7 @@
     "cuota": 1.76,
     "prob": 0.5875987272677373,
     "commence": 1795878000.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.5750725986405575
    }
   ]
@@ -5485,8 +5485,8 @@
   "prob": 0.4924403234565826,
   "edge": 2.42758727896919,
   "stake": 5.62,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -5.62,
   "patas": [
    {
     "id": "dc42f49649c5329c2c47f94fc4ca0c89",
@@ -5499,7 +5499,7 @@
     "cuota": 2.08,
     "prob": 0.4924403234565826,
     "commence": 1795878000.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.4841103798784831
    }
   ]
@@ -5527,7 +5527,7 @@
     "prob": 0.27018753280077296,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.2704114630277065
+    "cierre_prob": 0.27113827727675116
    }
   ]
  },
@@ -5593,8 +5593,8 @@
   "prob": 0.5750725986405575,
   "edge": 2.3629225580192426,
   "stake": 7.57,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 5.9,
   "patas": [
    {
     "id": "c836236766f7859e3c1d61caa581abe1",
@@ -5607,7 +5607,7 @@
     "cuota": 1.78,
     "prob": 0.5750725986405575,
     "commence": 1795878000.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": null
    }
   ]
@@ -5636,6 +5636,141 @@
     "commence": 1795887000.0,
     "resultado": null,
     "cierre_prob": 0.2537169250526989
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1795897405.460422,
+  "cuota": 2.45,
+  "prob": 0.43269859231490415,
+  "edge": 6.011155117151534,
+  "stake": 10.36,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "71c08940a73e9f42d503449f052a1bdf",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Toulouse vs Rennes",
+    "sel": "Toulouse",
+    "raw": "Toulouse",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.45,
+    "prob": 0.43269859231490415,
+    "commence": 1795968900.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "888sport",
+  "ts": 1795897406.218169,
+  "cuota": 2.75,
+  "prob": 0.37624848014675955,
+  "edge": 3.468332040358879,
+  "stake": 4.95,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "2f2c60fafdc3fd106d71517a9de4f2b1",
+    "sport": "basketball_nba",
+    "partido": "Washington Wizards vs Orlando Magic",
+    "sel": "Washington Wizards",
+    "raw": "Washington Wizards",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.75,
+    "prob": 0.37624848014675955,
+    "commence": 1795903800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1795897406.704503,
+  "cuota": 4.3,
+  "prob": 0.23949700899466564,
+  "edge": 2.983713867706217,
+  "stake": 2.26,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "f45e9062c2f755b977c98d496c22697b",
+    "sport": "soccer_epl",
+    "partido": "Everton vs Liverpool",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.3,
+    "prob": 0.23949700899466564,
+    "commence": 1795953600.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1795897407.49796,
+  "cuota": 1.26,
+  "prob": 0.8106162870776449,
+  "edge": 2.1376521717832553,
+  "stake": 20.55,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "69fc06d019491be2aa1bf69b8f8041e3",
+    "sport": "soccer_spain_la_liga",
+    "partido": "Deportivo La Coruña vs Barcelona",
+    "sel": "Barcelona",
+    "raw": "Barcelona",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.26,
+    "prob": 0.8106162870776449,
+    "commence": 1795965300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1795897408.403937,
+  "cuota": 4.0,
+  "prob": 0.25523917496494686,
+  "edge": 2.095669985978743,
+  "stake": 1.75,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Auxerre vs Marseille",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.0,
+    "prob": 0.25523917496494686,
+    "commence": 1795960800.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
