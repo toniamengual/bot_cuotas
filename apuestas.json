@@ -4609,7 +4609,7 @@
     "prob": 0.25257771844343363,
     "commence": 1795887000.0,
     "resultado": null,
-    "cierre_prob": 0.2484333856478369
+    "cierre_prob": 0.2529472513261784
    }
   ]
  },
@@ -4690,7 +4690,7 @@
     "prob": 0.26979715504073964,
     "commence": 1795895100.0,
     "resultado": null,
-    "cierre_prob": 0.2745241075513539
+    "cierre_prob": 0.2727283252562528
    }
   ]
  },
@@ -4717,7 +4717,7 @@
     "prob": 0.8165996389574468,
     "commence": 1795895100.0,
     "resultado": null,
-    "cierre_prob": 0.8255194114164959
+    "cierre_prob": 0.8244500386415157
    }
   ]
  },
@@ -4852,7 +4852,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.28742719072980194
+    "cierre_prob": 0.2872439038267657
    }
   ]
  },
@@ -4933,7 +4933,7 @@
     "prob": 0.259336683592694,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.2618959882546259
+    "cierre_prob": 0.26269228928579924
    }
   ]
  },
@@ -4960,7 +4960,7 @@
     "prob": 0.2461394058879774,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.2524668286669409
+    "cierre_prob": 0.2532576632454927
    }
   ]
  },
@@ -4987,7 +4987,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.28742719072980194
+    "cierre_prob": 0.2872439038267657
    }
   ]
  },
@@ -5122,7 +5122,7 @@
     "prob": 0.27235722992602374,
     "commence": 1795895100.0,
     "resultado": null,
-    "cierre_prob": 0.2745241075513539
+    "cierre_prob": 0.2727283252562528
    }
   ]
  },
@@ -5257,7 +5257,7 @@
     "prob": 0.25884623919061966,
     "commence": 1795969800.0,
     "resultado": null,
-    "cierre_prob": 0.26118145979215296
+    "cierre_prob": 0.26330050208098066
    }
   ]
  },
@@ -5284,7 +5284,7 @@
     "prob": 0.2723271795389117,
     "commence": 1795895100.0,
     "resultado": null,
-    "cierre_prob": 0.2745241075513539
+    "cierre_prob": 0.2727283252562528
    }
   ]
  },
@@ -5338,7 +5338,7 @@
     "prob": 0.3961133968867205,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.4086731832090903
+    "cierre_prob": 0.41007016189610535
    }
   ]
  },
@@ -5365,7 +5365,7 @@
     "prob": 0.2529013068066688,
     "commence": 1795887000.0,
     "resultado": null,
-    "cierre_prob": 0.25844472044992134
+    "cierre_prob": 0.2537169250526989
    }
   ]
  },
@@ -5377,8 +5377,8 @@
   "prob": 0.6405030536403448,
   "edge": 3.761494689735856,
   "stake": 15.17,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -15.17,
   "patas": [
    {
     "id": "d2bc2d3b4a81177cb6b86f4add6ff81f",
@@ -5391,7 +5391,7 @@
     "cuota": 1.62,
     "prob": 0.6405030536403448,
     "commence": 1795869000.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.638137661286533
    }
   ]
@@ -5404,8 +5404,8 @@
   "prob": 0.26262695771972405,
   "edge": 3.7376482992909965,
   "stake": 3.17,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -3.17,
   "patas": [
    {
     "id": "a1d96ec37a8b7022ef39a7755a655243",
@@ -5418,7 +5418,7 @@
     "cuota": 3.95,
     "prob": 0.26262695771972405,
     "commence": 1795869000.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.25009146594006443
    }
   ]
@@ -5446,7 +5446,7 @@
     "prob": 0.406064362736101,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.4086731832090903
+    "cierre_prob": 0.41007016189610535
    }
   ]
  },
@@ -5527,7 +5527,7 @@
     "prob": 0.27018753280077296,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2704114630277065
    }
   ]
  },
@@ -5554,7 +5554,7 @@
     "prob": 0.49553867066496493,
     "commence": 1795895100.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.4946072475740917
    }
   ]
  },
@@ -5566,8 +5566,8 @@
   "prob": 0.48323922519772194,
   "edge": 2.4467157419170604,
   "stake": 5.46,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 6.12,
   "patas": [
    {
     "id": "a1d96ec37a8b7022ef39a7755a655243",
@@ -5580,7 +5580,7 @@
     "cuota": 2.12,
     "prob": 0.48323922519772194,
     "commence": 1795869000.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": null
    }
   ]
@@ -5635,7 +5635,7 @@
     "prob": 0.25844472044992134,
     "commence": 1795887000.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2537169250526989
    }
   ]
  }
