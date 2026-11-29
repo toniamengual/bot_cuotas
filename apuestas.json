@@ -4852,7 +4852,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.27188173426895845
+    "cierre_prob": 0.2747766306397541
    }
   ]
  },
@@ -4987,7 +4987,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.27188173426895845
+    "cierre_prob": 0.2747766306397541
    }
   ]
  },
@@ -5257,7 +5257,7 @@
     "prob": 0.25884623919061966,
     "commence": 1795969800.0,
     "resultado": null,
-    "cierre_prob": 0.2585994148633724
+    "cierre_prob": 0.25374408995621067
    }
   ]
  },
@@ -5527,7 +5527,7 @@
     "prob": 0.27018753280077296,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.2740980516824271
+    "cierre_prob": 0.2720669673751293
    }
   ]
  },
@@ -5701,8 +5701,8 @@
   "prob": 0.23949700899466564,
   "edge": 2.983713867706217,
   "stake": 2.26,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 7.46,
   "patas": [
    {
     "id": "f45e9062c2f755b977c98d496c22697b",
@@ -5715,7 +5715,7 @@
     "cuota": 4.3,
     "prob": 0.23949700899466564,
     "commence": 1795953600.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.23945995266788922
    }
   ]
@@ -5836,8 +5836,8 @@
   "prob": 0.3048230798081619,
   "edge": 2.4205548155423973,
   "stake": 2.56,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 6.04,
   "patas": [
    {
     "id": "1ab9541320cecbe9f043565fd4a141e0",
@@ -5850,7 +5850,7 @@
     "cuota": 3.36,
     "prob": 0.3048230798081619,
     "commence": 1795957200.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.29939416366588495
    }
   ]
@@ -5903,6 +5903,87 @@
     "punto": null,
     "cuota": 3.84,
     "prob": 0.2740980516824271,
+    "commence": 1795981500.0,
+    "resultado": null,
+    "cierre_prob": 0.2720669673751293
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1795969413.642176,
+  "cuota": 2.48,
+  "prob": 0.41751884128389016,
+  "edge": 3.5446726384047667,
+  "stake": 5.99,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "f66a6f648547af78d03e6650d6d7ccc6",
+    "sport": "basketball_nba",
+    "partido": "Toronto Raptors vs Denver Nuggets",
+    "sel": "Toronto Raptors",
+    "raw": "Toronto Raptors",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.48,
+    "prob": 0.41751884128389016,
+    "commence": 1795993800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1795969414.217432,
+  "cuota": 3.8,
+  "prob": 0.2720669673751293,
+  "edge": 3.38544760254913,
+  "stake": 3.02,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "sport": "soccer_italy_serie_a",
+    "partido": "Como vs Juventus",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.8,
+    "prob": 0.2720669673751293,
+    "commence": 1795981500.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1795969415.058669,
+  "cuota": 3.75,
+  "prob": 0.2747766306397541,
+  "edge": 3.041236489907795,
+  "stake": 2.76,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "ca8aa566e27e1d05b47e8151b2066f9a",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lyon vs AS Monaco",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.75,
+    "prob": 0.2747766306397541,
     "commence": 1795981500.0,
     "resultado": null,
     "cierre_prob": null
