@@ -4852,7 +4852,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.27891606963932275
+    "cierre_prob": 0.27188173426895845
    }
   ]
  },
@@ -4933,7 +4933,7 @@
     "prob": 0.259336683592694,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.25834066263571853
+    "cierre_prob": 0.24006237487060433
    }
   ]
  },
@@ -4960,7 +4960,7 @@
     "prob": 0.2461394058879774,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.25142551474846897
+    "cierre_prob": 0.2513988723849113
    }
   ]
  },
@@ -4987,7 +4987,7 @@
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.27891606963932275
+    "cierre_prob": 0.27188173426895845
    }
   ]
  },
@@ -5257,7 +5257,7 @@
     "prob": 0.25884623919061966,
     "commence": 1795969800.0,
     "resultado": null,
-    "cierre_prob": 0.25176775176332505
+    "cierre_prob": 0.2585994148633724
    }
   ]
  },
@@ -5338,7 +5338,7 @@
     "prob": 0.3961133968867205,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.43100563506945755
+    "cierre_prob": 0.4290449558613426
    }
   ]
  },
@@ -5446,7 +5446,7 @@
     "prob": 0.406064362736101,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.43100563506945755
+    "cierre_prob": 0.4290449558613426
    }
   ]
  },
@@ -5527,7 +5527,7 @@
     "prob": 0.27018753280077296,
     "commence": 1795981500.0,
     "resultado": null,
-    "cierre_prob": 0.27062995444692145
+    "cierre_prob": 0.2740980516824271
    }
   ]
  },
@@ -5662,7 +5662,7 @@
     "prob": 0.43269859231490415,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": 0.43100563506945755
+    "cierre_prob": 0.4290449558613426
    }
   ]
  },
@@ -5743,7 +5743,7 @@
     "prob": 0.8106162870776449,
     "commence": 1795965300.0,
     "resultado": null,
-    "cierre_prob": 0.8186536113929751
+    "cierre_prob": 0.7946748477069141
    }
   ]
  },
@@ -5770,7 +5770,7 @@
     "prob": 0.25523917496494686,
     "commence": 1795960800.0,
     "resultado": null,
-    "cierre_prob": 0.25142551474846897
+    "cierre_prob": 0.2513988723849113
    }
   ]
  },
@@ -5797,7 +5797,7 @@
     "prob": 0.2519170704430454,
     "commence": 1795961100.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.25495210225442416
    }
   ]
  },
@@ -5824,7 +5824,7 @@
     "prob": 0.43100563506945755,
     "commence": 1795968900.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.4290449558613426
    }
   ]
  },
@@ -5851,7 +5851,7 @@
     "prob": 0.3048230798081619,
     "commence": 1795957200.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.29939416366588495
    }
   ]
  },
@@ -5877,6 +5877,33 @@
     "cuota": 1.25,
     "prob": 0.8186536113929751,
     "commence": 1795965300.0,
+    "resultado": null,
+    "cierre_prob": 0.7946748477069141
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1795955005.632558,
+  "cuota": 3.84,
+  "prob": 0.2740980516824271,
+  "edge": 5.253651846052021,
+  "stake": 4.62,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3876ad367184af2f8fc04a544fc894aa",
+    "sport": "soccer_italy_serie_a",
+    "partido": "Como vs Juventus",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.84,
+    "prob": 0.2740980516824271,
+    "commence": 1795981500.0,
     "resultado": null,
     "cierre_prob": null
    }
