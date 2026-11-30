@@ -4837,8 +4837,8 @@
   "prob": 0.2864312955013586,
   "edge": 4.547422857995875,
   "stake": 4.29,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -4.29,
   "patas": [
    {
     "id": "ca8aa566e27e1d05b47e8151b2066f9a",
@@ -4851,7 +4851,7 @@
     "cuota": 3.65,
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2747766306397541
    }
   ]
@@ -4972,8 +4972,8 @@
   "prob": 0.2864312955013586,
   "edge": 3.11526638048909,
   "stake": 3.0,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -3.0,
   "patas": [
    {
     "id": "ca8aa566e27e1d05b47e8151b2066f9a",
@@ -4986,7 +4986,7 @@
     "cuota": 3.6,
     "prob": 0.2864312955013586,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2747766306397541
    }
   ]
@@ -5512,8 +5512,8 @@
   "prob": 0.27018753280077296,
   "edge": 3.2116375298952615,
   "stake": 2.85,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.85,
   "patas": [
    {
     "id": "3876ad367184af2f8fc04a544fc894aa",
@@ -5526,7 +5526,7 @@
     "cuota": 3.82,
     "prob": 0.27018753280077296,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2720669673751293
    }
   ]
@@ -5890,8 +5890,8 @@
   "prob": 0.2740980516824271,
   "edge": 5.253651846052021,
   "stake": 4.62,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -4.62,
   "patas": [
    {
     "id": "3876ad367184af2f8fc04a544fc894aa",
@@ -5904,7 +5904,7 @@
     "cuota": 3.84,
     "prob": 0.2740980516824271,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2720669673751293
    }
   ]
@@ -5917,8 +5917,8 @@
   "prob": 0.41751884128389016,
   "edge": 3.5446726384047667,
   "stake": 5.99,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 8.87,
   "patas": [
    {
     "id": "f66a6f648547af78d03e6650d6d7ccc6",
@@ -5931,7 +5931,7 @@
     "cuota": 2.48,
     "prob": 0.41751884128389016,
     "commence": 1795993800.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.42173943663239194
    }
   ]
@@ -5944,8 +5944,8 @@
   "prob": 0.2720669673751293,
   "edge": 3.38544760254913,
   "stake": 3.02,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -3.02,
   "patas": [
    {
     "id": "3876ad367184af2f8fc04a544fc894aa",
@@ -5958,7 +5958,7 @@
     "cuota": 3.8,
     "prob": 0.2720669673751293,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": null
    }
   ]
@@ -5971,8 +5971,8 @@
   "prob": 0.2747766306397541,
   "edge": 3.041236489907795,
   "stake": 2.76,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.76,
   "patas": [
    {
     "id": "ca8aa566e27e1d05b47e8151b2066f9a",
@@ -5985,7 +5985,7 @@
     "cuota": 3.75,
     "prob": 0.2747766306397541,
     "commence": 1795981500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": null
    }
   ]
@@ -6011,6 +6011,60 @@
     "punto": null,
     "cuota": 2.07,
     "prob": 0.49824958356595,
+    "commence": 1796068800.0,
+    "resultado": null,
+    "cierre_prob": 0.4629429382905454
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796027005.616951,
+  "cuota": 4.25,
+  "prob": 0.24134507304100847,
+  "edge": 2.571656042428594,
+  "stake": 1.98,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "5f5235df01a384e23ff224101ff175e1",
+    "sport": "soccer_epl",
+    "partido": "Brentford vs Arsenal",
+    "sel": "Brentford",
+    "raw": "Brentford",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.25,
+    "prob": 0.24134507304100847,
+    "commence": 1796242500.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1796027006.524749,
+  "cuota": 3.35,
+  "prob": 0.3052941136957389,
+  "edge": 2.2735280880725295,
+  "stake": 2.42,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "b648a7246af1d3a839b0fcd212849a7c",
+    "sport": "soccer_spain_la_liga",
+    "partido": "Espanyol vs Getafe",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.35,
+    "prob": 0.3052941136957389,
     "commence": 1796068800.0,
     "resultado": null,
     "cierre_prob": null
