@@ -6013,7 +6013,7 @@
     "prob": 0.49824958356595,
     "commence": 1796068800.0,
     "resultado": null,
-    "cierre_prob": 0.4610692939014999
+    "cierre_prob": 0.4649737831373108
    }
   ]
  },
@@ -6040,7 +6040,7 @@
     "prob": 0.24134507304100847,
     "commence": 1796242500.0,
     "resultado": null,
-    "cierre_prob": 0.2414511273320127
+    "cierre_prob": 0.24125473034904724
    }
   ]
  },
@@ -6067,7 +6067,34 @@
     "prob": 0.3052941136957389,
     "commence": 1796068800.0,
     "resultado": null,
-    "cierre_prob": 0.3050534639029201
+    "cierre_prob": 0.3053228752960963
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1796055814.667803,
+  "cuota": 3.28,
+  "prob": 0.3114367941484239,
+  "edge": 2.151268480683033,
+  "stake": 2.36,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+    "sport": "basketball_nba",
+    "partido": "Houston Rockets vs Los Angeles Lakers",
+    "sel": "Los Angeles Lakers",
+    "raw": "Los Angeles Lakers",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.28,
+    "prob": 0.3114367941484239,
+    "commence": 1796085600.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
