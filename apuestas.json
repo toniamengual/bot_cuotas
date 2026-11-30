@@ -6040,7 +6040,7 @@
     "prob": 0.24134507304100847,
     "commence": 1796242500.0,
     "resultado": null,
-    "cierre_prob": 0.24125473034904724
+    "cierre_prob": 0.24520677649622513
    }
   ]
  },
@@ -6093,6 +6093,33 @@
     "cuota": 3.28,
     "prob": 0.3114367941484239,
     "commence": 1796085600.0,
+    "resultado": null,
+    "cierre_prob": 0.3344892788816399
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796070203.501079,
+  "cuota": 4.2,
+  "prob": 0.24520677649622513,
+  "edge": 2.9868461284145553,
+  "stake": 2.33,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "5f5235df01a384e23ff224101ff175e1",
+    "sport": "soccer_epl",
+    "partido": "Brentford vs Arsenal",
+    "sel": "Brentford",
+    "raw": "Brentford",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.2,
+    "prob": 0.24520677649622513,
+    "commence": 1796242500.0,
     "resultado": null,
     "cierre_prob": null
    }
