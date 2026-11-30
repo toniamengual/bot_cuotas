@@ -6013,7 +6013,7 @@
     "prob": 0.49824958356595,
     "commence": 1796068800.0,
     "resultado": null,
-    "cierre_prob": 0.4629429382905454
+    "cierre_prob": 0.4610692939014999
    }
   ]
  },
@@ -6040,7 +6040,7 @@
     "prob": 0.24134507304100847,
     "commence": 1796242500.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2414511273320127
    }
   ]
  },
@@ -6067,7 +6067,7 @@
     "prob": 0.3052941136957389,
     "commence": 1796068800.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.3050534639029201
    }
   ]
  }
