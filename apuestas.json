@@ -6040,7 +6040,7 @@
     "prob": 0.24134507304100847,
     "commence": 1796242500.0,
     "resultado": null,
-    "cierre_prob": 0.23768411301868567
+    "cierre_prob": 0.24783612201934513
    }
   ]
  },
@@ -6121,7 +6121,34 @@
     "prob": 0.24520677649622513,
     "commence": 1796242500.0,
     "resultado": null,
-    "cierre_prob": 0.23768411301868567
+    "cierre_prob": 0.24783612201934513
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "888sport",
+  "ts": 1796142205.355274,
+  "cuota": 1.91,
+  "prob": 0.5355150888341322,
+  "edge": 2.2833819673192535,
+  "stake": 6.27,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "91ed2dba95756398ec7febd3bf857aab",
+    "sport": "basketball_nba",
+    "partido": "Golden State Warriors vs Utah Jazz",
+    "sel": "Menos de 216.5",
+    "raw": "Under",
+    "mercado": "totals",
+    "punto": 216.5,
+    "cuota": 1.91,
+    "prob": 0.5355150888341322,
+    "commence": 1796181000.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
