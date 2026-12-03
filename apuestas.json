@@ -6202,6 +6202,87 @@
     "prob": 0.6574760364652703,
     "commence": 1796487300.0,
     "resultado": null,
+    "cierre_prob": 0.6690802457274927
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Winamax",
+  "ts": 1796329407.835295,
+  "cuota": 4.9,
+  "prob": 0.20801899996246112,
+  "edge": 1.9293099816059645,
+  "stake": 1.24,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "fead8c029f933d58e55e0bd36236e87e",
+    "sport": "soccer_epl",
+    "partido": "Manchester United vs Coventry City",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.9,
+    "prob": 0.20801899996246112,
+    "commence": 1796482800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796329408.708819,
+  "cuota": 3.85,
+  "prob": 0.2742363433441554,
+  "edge": 5.580992187499834,
+  "stake": 4.9,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "2c07c0c3ca22cd045e140f4054b91323",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Marseille vs Nice",
+    "sel": "Nice",
+    "raw": "Nice",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.85,
+    "prob": 0.2742363433441554,
+    "commence": 1796586300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796329409.326751,
+  "cuota": 1.54,
+  "prob": 0.6690802457274927,
+  "edge": 3.0383578420338786,
+  "stake": 14.07,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "0664eb46841c1e73a465bfca504b9b54",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lille vs Auxerre",
+    "sel": "Lille",
+    "raw": "Lille",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.54,
+    "prob": 0.6690802457274927,
+    "commence": 1796487300.0,
+    "resultado": null,
     "cierre_prob": null
    }
   ]
