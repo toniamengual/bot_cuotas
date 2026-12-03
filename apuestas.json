@@ -6178,5 +6178,32 @@
     "cierre_prob": null
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796315007.05846,
+  "cuota": 1.56,
+  "prob": 0.6574760364652703,
+  "edge": 2.566261688582161,
+  "stake": 11.46,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "0664eb46841c1e73a465bfca504b9b54",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lille vs Auxerre",
+    "sel": "Lille",
+    "raw": "Lille",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.56,
+    "prob": 0.6574760364652703,
+    "commence": 1796487300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
