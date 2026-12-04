@@ -6202,7 +6202,7 @@
     "prob": 0.6574760364652703,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6739580485998857
+    "cierre_prob": 0.6814493721069469
    }
   ]
  },
@@ -6229,7 +6229,7 @@
     "prob": 0.20801899996246112,
     "commence": 1796482800.0,
     "resultado": null,
-    "cierre_prob": 0.20524157975472432
+    "cierre_prob": 0.20641582267845612
    }
   ]
  },
@@ -6256,7 +6256,7 @@
     "prob": 0.2742363433441554,
     "commence": 1796586300.0,
     "resultado": null,
-    "cierre_prob": 0.2703278708459653
+    "cierre_prob": 0.27413010544669236
    }
   ]
  },
@@ -6283,7 +6283,7 @@
     "prob": 0.6690802457274927,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6739580485998857
+    "cierre_prob": 0.6814493721069469
    }
   ]
  },
@@ -6337,7 +6337,7 @@
     "prob": 0.2553159854557815,
     "commence": 1796565600.0,
     "resultado": null,
-    "cierre_prob": 0.25473561195421
+    "cierre_prob": 0.2558876109371521
    }
   ]
  },
@@ -6364,7 +6364,7 @@
     "prob": 0.7394241217250326,
     "commence": 1796499900.0,
     "resultado": null,
-    "cierre_prob": 0.7395066366381637
+    "cierre_prob": 0.739568313937491
    }
   ]
  },
@@ -6390,6 +6390,33 @@
     "cuota": 2.1,
     "prob": 0.48727802556176875,
     "commence": 1796562000.0,
+    "resultado": null,
+    "cierre_prob": 0.4894380183153542
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796415804.107927,
+  "cuota": 1.5,
+  "prob": 0.6814493721069469,
+  "edge": 2.2174058160420396,
+  "stake": 11.09,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "0664eb46841c1e73a465bfca504b9b54",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lille vs Auxerre",
+    "sel": "Lille",
+    "raw": "Lille",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.5,
+    "prob": 0.6814493721069469,
+    "commence": 1796487300.0,
     "resultado": null,
     "cierre_prob": null
    }
