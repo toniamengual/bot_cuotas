@@ -6202,7 +6202,7 @@
     "prob": 0.6574760364652703,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6696872229233525
+    "cierre_prob": 0.6718569727568648
    }
   ]
  },
@@ -6229,7 +6229,7 @@
     "prob": 0.20801899996246112,
     "commence": 1796482800.0,
     "resultado": null,
-    "cierre_prob": 0.20545416237106137
+    "cierre_prob": 0.20705720623033289
    }
   ]
  },
@@ -6283,7 +6283,7 @@
     "prob": 0.6690802457274927,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6696872229233525
+    "cierre_prob": 0.6718569727568648
    }
   ]
  },
@@ -6309,6 +6309,60 @@
     "cuota": 2.06,
     "prob": 0.5,
     "commence": 1796413500.0,
+    "resultado": null,
+    "cierre_prob": 0.4818742902710987
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796387005.354491,
+  "cuota": 4.0,
+  "prob": 0.2553159854557815,
+  "edge": 2.1263941823125965,
+  "stake": 1.77,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Troyes vs Lyon",
+    "sel": "Troyes",
+    "raw": "Troyes",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.0,
+    "prob": 0.2553159854557815,
+    "commence": 1796565600.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796387005.964818,
+  "cuota": 1.38,
+  "prob": 0.7394241217250326,
+  "edge": 2.0405287980544973,
+  "stake": 13.42,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "162927041eba2297840966c6f7955053",
+    "sport": "soccer_france_ligue_one",
+    "partido": "RC Lens vs Le Havre",
+    "sel": "RC Lens",
+    "raw": "RC Lens",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.38,
+    "prob": 0.7394241217250326,
+    "commence": 1796499900.0,
     "resultado": null,
     "cierre_prob": null
    }
