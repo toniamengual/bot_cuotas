@@ -6202,7 +6202,7 @@
     "prob": 0.6574760364652703,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6718569727568648
+    "cierre_prob": 0.6739580485998857
    }
   ]
  },
@@ -6229,7 +6229,7 @@
     "prob": 0.20801899996246112,
     "commence": 1796482800.0,
     "resultado": null,
-    "cierre_prob": 0.20705720623033289
+    "cierre_prob": 0.20524157975472432
    }
   ]
  },
@@ -6256,7 +6256,7 @@
     "prob": 0.2742363433441554,
     "commence": 1796586300.0,
     "resultado": null,
-    "cierre_prob": 0.2704341087434284
+    "cierre_prob": 0.2703278708459653
    }
   ]
  },
@@ -6283,7 +6283,7 @@
     "prob": 0.6690802457274927,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6718569727568648
+    "cierre_prob": 0.6739580485998857
    }
   ]
  },
@@ -6310,7 +6310,7 @@
     "prob": 0.5,
     "commence": 1796413500.0,
     "resultado": null,
-    "cierre_prob": 0.4818742902710987
+    "cierre_prob": 0.48278318964821737
    }
   ]
  },
@@ -6337,7 +6337,7 @@
     "prob": 0.2553159854557815,
     "commence": 1796565600.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.25473561195421
    }
   ]
  },
@@ -6363,6 +6363,33 @@
     "cuota": 1.38,
     "prob": 0.7394241217250326,
     "commence": 1796499900.0,
+    "resultado": null,
+    "cierre_prob": 0.7395066366381637
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1796401402.717315,
+  "cuota": 2.1,
+  "prob": 0.48727802556176875,
+  "edge": 2.3283853679714417,
+  "stake": 5.29,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "b3ecf4f05571a5c613459857c9b3f7b0",
+    "sport": "soccer_spain_la_liga",
+    "partido": "CA Osasuna vs Elche CF",
+    "sel": "CA Osasuna",
+    "raw": "CA Osasuna",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.1,
+    "prob": 0.48727802556176875,
+    "commence": 1796562000.0,
     "resultado": null,
     "cierre_prob": null
    }
