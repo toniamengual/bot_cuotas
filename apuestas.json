@@ -6256,7 +6256,7 @@
     "prob": 0.2742363433441554,
     "commence": 1796586300.0,
     "resultado": null,
-    "cierre_prob": 0.27111217303536994
+    "cierre_prob": 0.27164284338527395
    }
   ]
  },
@@ -6337,7 +6337,7 @@
     "prob": 0.2553159854557815,
     "commence": 1796565600.0,
     "resultado": null,
-    "cierre_prob": 0.2536767961900986
+    "cierre_prob": 0.2511502048910602
    }
   ]
  },
@@ -6364,7 +6364,7 @@
     "prob": 0.7394241217250326,
     "commence": 1796499900.0,
     "resultado": null,
-    "cierre_prob": 0.7370741380624186
+    "cierre_prob": 0.7404886219151376
    }
   ]
  },
@@ -6391,7 +6391,7 @@
     "prob": 0.48727802556176875,
     "commence": 1796562000.0,
     "resultado": null,
-    "cierre_prob": 0.48541454490060937
+    "cierre_prob": 0.48350935887467456
    }
   ]
  },
@@ -6445,7 +6445,7 @@
     "prob": 0.2745759794577694,
     "commence": 1796499900.0,
     "resultado": null,
-    "cierre_prob": 0.2683053201619486
+    "cierre_prob": 0.26872822091781545
    }
   ]
  },
@@ -6473,6 +6473,87 @@
     "commence": 1796487300.0,
     "resultado": null,
     "cierre_prob": 0.6944873383409622
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796487807.099528,
+  "cuota": 3.9,
+  "prob": 0.27164284338527395,
+  "edge": 5.940708920256843,
+  "stake": 5.12,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "2c07c0c3ca22cd045e140f4054b91323",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Marseille vs Nice",
+    "sel": "Nice",
+    "raw": "Nice",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.9,
+    "prob": 0.27164284338527395,
+    "commence": 1796586300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Codere (IT)",
+  "ts": 1796487807.833987,
+  "cuota": 1.55,
+  "prob": 0.66714508673818,
+  "edge": 3.4074884444178943,
+  "stake": 15.49,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "11e1b8546651036ec5c70eb8e91bb622",
+    "sport": "soccer_italy_serie_a",
+    "partido": "Frosinone vs Inter Milan",
+    "sel": "Inter Milan",
+    "raw": "Inter Milan",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.55,
+    "prob": 0.66714508673818,
+    "commence": 1796490000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796487808.565049,
+  "cuota": 3.7,
+  "prob": 0.2772762277809886,
+  "edge": 2.5922042789657818,
+  "stake": 2.4,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3160c4ebce077755037d4ff63025fca5",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Rennes vs Brest",
+    "sel": "Brest",
+    "raw": "Brest",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.7,
+    "prob": 0.2772762277809886,
+    "commence": 1796573700.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
