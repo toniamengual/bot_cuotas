@@ -6202,7 +6202,7 @@
     "prob": 0.6574760364652703,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6814493721069469
+    "cierre_prob": 0.6935448377514606
    }
   ]
  },
@@ -6229,7 +6229,7 @@
     "prob": 0.20801899996246112,
     "commence": 1796482800.0,
     "resultado": null,
-    "cierre_prob": 0.20641582267845612
+    "cierre_prob": 0.20911385359554116
    }
   ]
  },
@@ -6256,7 +6256,7 @@
     "prob": 0.2742363433441554,
     "commence": 1796586300.0,
     "resultado": null,
-    "cierre_prob": 0.27413010544669236
+    "cierre_prob": 0.27111217303536994
    }
   ]
  },
@@ -6283,7 +6283,7 @@
     "prob": 0.6690802457274927,
     "commence": 1796487300.0,
     "resultado": null,
-    "cierre_prob": 0.6814493721069469
+    "cierre_prob": 0.6935448377514606
    }
   ]
  },
@@ -6295,8 +6295,8 @@
   "prob": 0.5,
   "edge": 3.0000000000000027,
   "stake": 7.08,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 7.5,
   "patas": [
    {
     "id": "7a3763ed676aa657abff78f841bb851c",
@@ -6309,7 +6309,7 @@
     "cuota": 2.06,
     "prob": 0.5,
     "commence": 1796413500.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.48278318964821737
    }
   ]
@@ -6337,7 +6337,7 @@
     "prob": 0.2553159854557815,
     "commence": 1796565600.0,
     "resultado": null,
-    "cierre_prob": 0.2558876109371521
+    "cierre_prob": 0.2536767961900986
    }
   ]
  },
@@ -6364,7 +6364,7 @@
     "prob": 0.7394241217250326,
     "commence": 1796499900.0,
     "resultado": null,
-    "cierre_prob": 0.739568313937491
+    "cierre_prob": 0.7319098748490037
    }
   ]
  },
@@ -6391,7 +6391,7 @@
     "prob": 0.48727802556176875,
     "commence": 1796562000.0,
     "resultado": null,
-    "cierre_prob": 0.4894380183153542
+    "cierre_prob": 0.48562550216495887
    }
   ]
  },
@@ -6416,6 +6416,60 @@
     "punto": null,
     "cuota": 1.5,
     "prob": 0.6814493721069469,
+    "commence": 1796487300.0,
+    "resultado": null,
+    "cierre_prob": 0.6935448377514606
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796459006.388136,
+  "cuota": 3.75,
+  "prob": 0.2745759794577694,
+  "edge": 2.965992296663522,
+  "stake": 2.7,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Strasbourg vs Lorient",
+    "sel": "Lorient",
+    "raw": "Lorient",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.75,
+    "prob": 0.2745759794577694,
+    "commence": 1796499900.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796459007.09613,
+  "cuota": 1.48,
+  "prob": 0.6935448377514606,
+  "edge": 2.6446359872161596,
+  "stake": 13.77,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "0664eb46841c1e73a465bfca504b9b54",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lille vs Auxerre",
+    "sel": "Lille",
+    "raw": "Lille",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.48,
+    "prob": 0.6935448377514606,
     "commence": 1796487300.0,
     "resultado": null,
     "cierre_prob": null
