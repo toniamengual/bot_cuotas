@@ -6583,5 +6583,32 @@
     "cierre_prob": 0.489037171653807
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1796747004.208712,
+  "cuota": 3.88,
+  "prob": 0.264530492493384,
+  "edge": 2.6378310874329847,
+  "stake": 2.29,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "c37eddcccf96c6e365db48d92361243e",
+    "sport": "soccer_uefa_champs_league",
+    "partido": "Aston Villa vs Paris Saint Germain",
+    "sel": "Aston Villa",
+    "raw": "Aston Villa",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.88,
+    "prob": 0.264530492493384,
+    "commence": 1796760000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
