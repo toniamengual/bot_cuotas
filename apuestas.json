@@ -6634,7 +6634,7 @@
     "prob": 0.469736728234089,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4916906499285146
+    "cierre_prob": 0.49113862318227247
    }
   ]
  },
@@ -6661,7 +6661,61 @@
     "prob": 0.48768494633338094,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4916906499285146
+    "cierre_prob": 0.49113862318227247
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796847804.198459,
+  "cuota": 4.3,
+  "prob": 0.24321854344644336,
+  "edge": 4.583973681970632,
+  "stake": 3.47,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "937d5d2a271843f9e36240ad5adde19d",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Angers vs Strasbourg",
+    "sel": "Angers",
+    "raw": "Angers",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.3,
+    "prob": 0.24321854344644336,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796847804.810527,
+  "cuota": 4.1,
+  "prob": 0.2512722905354231,
+  "edge": 3.021639119523467,
+  "stake": 2.44,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "937d5d2a271843f9e36240ad5adde19d",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Angers vs Strasbourg",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.1,
+    "prob": 0.2512722905354231,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
