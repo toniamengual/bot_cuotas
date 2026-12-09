@@ -6634,7 +6634,34 @@
     "prob": 0.469736728234089,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4709099903957274
+    "cierre_prob": 0.48768494633338094
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1796819004.908905,
+  "cuota": 2.1,
+  "prob": 0.48768494633338094,
+  "edge": 2.4138387300099984,
+  "stake": 5.49,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "sport": "soccer_spain_la_liga",
+    "partido": "Elche CF vs Sevilla",
+    "sel": "Sevilla",
+    "raw": "Sevilla",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.1,
+    "prob": 0.48768494633338094,
+    "commence": 1797019200.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
