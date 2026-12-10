@@ -6634,7 +6634,7 @@
     "prob": 0.469736728234089,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4937358861783508
+    "cierre_prob": 0.4984260881476618
    }
   ]
  },
@@ -6661,7 +6661,7 @@
     "prob": 0.48768494633338094,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4937358861783508
+    "cierre_prob": 0.4984260881476618
    }
   ]
  },
@@ -6688,7 +6688,7 @@
     "prob": 0.24321854344644336,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2433724938064807
+    "cierre_prob": 0.243890113358448
    }
   ]
  },
@@ -6715,7 +6715,34 @@
     "prob": 0.2512722905354231,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.25478604501001745
+    "cierre_prob": 0.25469455884995895
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796905416.981914,
+  "cuota": 1.48,
+  "prob": 0.6900318277299781,
+  "edge": 2.124710504036753,
+  "stake": 11.07,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "8355d2b362515c39c6512b7ae68a9ee1",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Paris Saint Germain vs Paris FC",
+    "sel": "Paris Saint Germain",
+    "raw": "Paris Saint Germain",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.48,
+    "prob": 0.6900318277299781,
+    "commence": 1797092100.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
