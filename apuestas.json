@@ -6634,7 +6634,7 @@
     "prob": 0.469736728234089,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4984260881476618
+    "cierre_prob": 0.4992044360300835
    }
   ]
  },
@@ -6661,7 +6661,7 @@
     "prob": 0.48768494633338094,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4984260881476618
+    "cierre_prob": 0.4992044360300835
    }
   ]
  },
@@ -6741,6 +6741,33 @@
     "cuota": 1.48,
     "prob": 0.6900318277299781,
     "commence": 1797092100.0,
+    "resultado": null,
+    "cierre_prob": 0.6852328647403888
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796919806.083973,
+  "cuota": 3.2,
+  "prob": 0.32070177548406814,
+  "edge": 2.6245681549018185,
+  "stake": 2.98,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3403ebd7d24ba00a0205b0cca08611cf",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lorient vs Lille",
+    "sel": "Lorient",
+    "raw": "Lorient",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.2,
+    "prob": 0.32070177548406814,
+    "commence": 1797170400.0,
     "resultado": null,
     "cierre_prob": null
    }
