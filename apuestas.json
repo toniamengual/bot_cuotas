@@ -6634,7 +6634,7 @@
     "prob": 0.469736728234089,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4906301650705703
+    "cierre_prob": 0.49486666842234833
    }
   ]
  },
@@ -6661,7 +6661,7 @@
     "prob": 0.48768494633338094,
     "commence": 1797019200.0,
     "resultado": null,
-    "cierre_prob": 0.4906301650705703
+    "cierre_prob": 0.49486666842234833
    }
   ]
  },
@@ -6688,7 +6688,7 @@
     "prob": 0.24321854344644336,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.24427343761362413
+    "cierre_prob": 0.24160854703465545
    }
   ]
  },
@@ -6715,7 +6715,7 @@
     "prob": 0.2512722905354231,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2501054061632697
+    "cierre_prob": 0.25207979274017944
    }
   ]
  },
@@ -6742,7 +6742,7 @@
     "prob": 0.6900318277299781,
     "commence": 1797092100.0,
     "resultado": null,
-    "cierre_prob": 0.6858065602893471
+    "cierre_prob": 0.6856658754617257
    }
   ]
  },
@@ -6769,7 +6769,7 @@
     "prob": 0.32070177548406814,
     "commence": 1797170400.0,
     "resultado": null,
-    "cierre_prob": 0.32147697730150493
+    "cierre_prob": 0.3157252870977801
    }
   ]
  },
@@ -6794,6 +6794,87 @@
     "punto": null,
     "cuota": 3.45,
     "prob": 0.298114997016636,
+    "commence": 1797191100.0,
+    "resultado": null,
+    "cierre_prob": 0.29656828153991094
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796977404.040653,
+  "cuota": 4.4,
+  "prob": 0.24160854703465545,
+  "edge": 6.30776069524841,
+  "stake": 4.64,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "937d5d2a271843f9e36240ad5adde19d",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Angers vs Strasbourg",
+    "sel": "Angers",
+    "raw": "Angers",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.4,
+    "prob": 0.24160854703465545,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796977404.746832,
+  "cuota": 3.65,
+  "prob": 0.2814865027166513,
+  "edge": 2.7425734915777378,
+  "stake": 2.59,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3a0779ac46ba3e73bb7dda80861e555d",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Le Havre vs Le Mans FC",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.65,
+    "prob": 0.2814865027166513,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1796977405.312832,
+  "cuota": 3.8,
+  "prob": 0.2691493338605341,
+  "edge": 2.2767468670029434,
+  "stake": 2.03,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "db66ca98c55cc867b1bec7b9522dd070",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lyon vs Marseille",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.8,
+    "prob": 0.2691493338605341,
     "commence": 1797191100.0,
     "resultado": null,
     "cierre_prob": null
