@@ -6688,7 +6688,7 @@
     "prob": 0.24321854344644336,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2455035382710481
+    "cierre_prob": 0.2431432747038786
    }
   ]
  },
@@ -6715,7 +6715,7 @@
     "prob": 0.2512722905354231,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.25642591576276447
+    "cierre_prob": 0.2587635603302427
    }
   ]
  },
@@ -6742,7 +6742,7 @@
     "prob": 0.6900318277299781,
     "commence": 1797092100.0,
     "resultado": null,
-    "cierre_prob": 0.649235870988383
+    "cierre_prob": 0.6498582939335601
    }
   ]
  },
@@ -6769,7 +6769,7 @@
     "prob": 0.32070177548406814,
     "commence": 1797170400.0,
     "resultado": null,
-    "cierre_prob": 0.31001833738678786
+    "cierre_prob": 0.3103591001576564
    }
   ]
  },
@@ -6796,7 +6796,7 @@
     "prob": 0.298114997016636,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.28704706611560493
+    "cierre_prob": 0.2835627816019606
    }
   ]
  },
@@ -6823,7 +6823,7 @@
     "prob": 0.24160854703465545,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2455035382710481
+    "cierre_prob": 0.2431432747038786
    }
   ]
  },
@@ -6850,7 +6850,7 @@
     "prob": 0.2814865027166513,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2889515057037593
+    "cierre_prob": 0.29038785016367524
    }
   ]
  },
@@ -6877,7 +6877,7 @@
     "prob": 0.2691493338605341,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.2688743943949533
+    "cierre_prob": 0.2715285208363941
    }
   ]
  },
@@ -6904,7 +6904,7 @@
     "prob": 0.2847155545380904,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.2889515057037593
+    "cierre_prob": 0.29038785016367524
    }
   ]
  },
@@ -6931,7 +6931,61 @@
     "prob": 0.552556913861658,
     "commence": 1797104700.0,
     "resultado": null,
-    "cierre_prob": 0.5533632359047507
+    "cierre_prob": 0.5558430514589026
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1797078205.028542,
+  "cuota": 3.85,
+  "prob": 0.2657193473419849,
+  "edge": 2.3019487266641825,
+  "stake": 2.02,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "bec1ad503aced23244a12656112a1292",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Nice vs RC Lens",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.85,
+    "prob": 0.2657193473419849,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1797078205.747755,
+  "cuota": 3.95,
+  "prob": 0.2587635603302427,
+  "edge": 2.211606330445881,
+  "stake": 1.87,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "937d5d2a271843f9e36240ad5adde19d",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Angers vs Strasbourg",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.95,
+    "prob": 0.2587635603302427,
+    "commence": 1797104700.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
