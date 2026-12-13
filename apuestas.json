@@ -6769,7 +6769,7 @@
     "prob": 0.32070177548406814,
     "commence": 1797170400.0,
     "resultado": null,
-    "cierre_prob": 0.30977319635172074
+    "cierre_prob": 0.28388381658429407
    }
   ]
  },
@@ -6796,7 +6796,7 @@
     "prob": 0.298114997016636,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.28386071323774464
+    "cierre_prob": 0.2856966557304933
    }
   ]
  },
@@ -6877,7 +6877,7 @@
     "prob": 0.2691493338605341,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.27778202653216844
+    "cierre_prob": 0.27674085301490464
    }
   ]
  },
@@ -7010,6 +7010,33 @@
     "punto": null,
     "cuota": 3.7,
     "prob": 0.27778202653216844,
+    "commence": 1797191100.0,
+    "resultado": null,
+    "cierre_prob": 0.27674085301490464
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1797164603.543762,
+  "cuota": 3.75,
+  "prob": 0.27674085301490464,
+  "edge": 3.7778198805892504,
+  "stake": 3.43,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "db66ca98c55cc867b1bec7b9522dd070",
+    "sport": "soccer_france_ligue_one",
+    "partido": "Lyon vs Marseille",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.75,
+    "prob": 0.27674085301490464,
     "commence": 1797191100.0,
     "resultado": null,
     "cierre_prob": null
