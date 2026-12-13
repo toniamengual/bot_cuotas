@@ -6796,7 +6796,7 @@
     "prob": 0.298114997016636,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.2856966557304933
+    "cierre_prob": 0.2860097575291036
    }
   ]
  },
@@ -6877,7 +6877,7 @@
     "prob": 0.2691493338605341,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.27674085301490464
+    "cierre_prob": 0.2777152845215776
    }
   ]
  },
@@ -7012,7 +7012,7 @@
     "prob": 0.27778202653216844,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": 0.27674085301490464
+    "cierre_prob": 0.2777152845215776
    }
   ]
  },
@@ -7039,7 +7039,7 @@
     "prob": 0.27674085301490464,
     "commence": 1797191100.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2777152845215776
    }
   ]
  }
