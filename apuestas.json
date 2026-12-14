@@ -6781,8 +6781,8 @@
   "prob": 0.298114997016636,
   "edge": 2.8496739707394303,
   "stake": 2.91,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 7.13,
   "patas": [
    {
     "id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -6795,7 +6795,7 @@
     "cuota": 3.45,
     "prob": 0.298114997016636,
     "commence": 1797191100.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.2860097575291036
    }
   ]
@@ -6862,8 +6862,8 @@
   "prob": 0.2691493338605341,
   "edge": 2.2767468670029434,
   "stake": 2.03,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.03,
   "patas": [
    {
     "id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -6876,7 +6876,7 @@
     "cuota": 3.8,
     "prob": 0.2691493338605341,
     "commence": 1797191100.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2777152845215776
    }
   ]
@@ -6997,8 +6997,8 @@
   "prob": 0.27778202653216844,
   "edge": 2.7793498169023323,
   "stake": 2.57,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.57,
   "patas": [
    {
     "id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -7011,7 +7011,7 @@
     "cuota": 3.7,
     "prob": 0.27778202653216844,
     "commence": 1797191100.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2777152845215776
    }
   ]
@@ -7024,8 +7024,8 @@
   "prob": 0.27674085301490464,
   "edge": 3.7778198805892504,
   "stake": 3.43,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -3.43,
   "patas": [
    {
     "id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -7038,7 +7038,7 @@
     "cuota": 3.75,
     "prob": 0.27674085301490464,
     "commence": 1797191100.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2777152845215776
    }
   ]
@@ -7051,8 +7051,8 @@
   "prob": 0.5489505230957145,
   "edge": 5.398500434377174,
   "stake": 14.67,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 13.5,
   "patas": [
    {
     "id": "da1f721bc9aa6db90dd73d1f7796417b",
@@ -7065,6 +7065,33 @@
     "cuota": 1.92,
     "prob": 0.5489505230957145,
     "commence": 1797199800.0,
+    "resultado": "won",
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1797236607.983991,
+  "cuota": 4.9,
+  "prob": 0.21061793009676108,
+  "edge": 3.2027857474129284,
+  "stake": 2.05,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "d046e964a12354295244efb4fedeff55",
+    "sport": "basketball_nba",
+    "partido": "Boston Celtics vs Washington Wizards",
+    "sel": "Washington Wizards",
+    "raw": "Washington Wizards",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.9,
+    "prob": 0.21061793009676108,
+    "commence": 1797295200.0,
     "resultado": null,
     "cierre_prob": null
    }
