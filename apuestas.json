@@ -7096,5 +7096,59 @@
     "cierre_prob": 0.27425750153482403
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1797409405.661444,
+  "cuota": 3.75,
+  "prob": 0.27560734730081454,
+  "edge": 3.3527552378054493,
+  "stake": 3.05,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
+    "sport": "soccer_efl_champ",
+    "partido": "West Bromwich Albion vs Sheffield United",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.75,
+    "prob": 0.27560734730081454,
+    "commence": 1797624000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "888sport",
+  "ts": 1797409406.207397,
+  "cuota": 2.15,
+  "prob": 0.4753053165935113,
+  "edge": 2.190643067604925,
+  "stake": 4.76,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "e746cc4d682ab4de0e5f5f8d43e995c2",
+    "sport": "basketball_nba",
+    "partido": "Chicago Bulls vs Utah Jazz",
+    "sel": "Utah Jazz",
+    "raw": "Utah Jazz",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.15,
+    "prob": 0.4753053165935113,
+    "commence": 1797469800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
