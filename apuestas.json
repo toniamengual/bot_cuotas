@@ -7120,7 +7120,7 @@
     "prob": 0.27560734730081454,
     "commence": 1797624000.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2750076560165518
    }
   ]
  },
@@ -7146,6 +7146,33 @@
     "cuota": 2.15,
     "prob": 0.4753053165935113,
     "commence": 1797469800.0,
+    "resultado": null,
+    "cierre_prob": 0.46730869863209823
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1797423803.596429,
+  "cuota": 1.83,
+  "prob": 0.5575448721827483,
+  "edge": 2.030711609442948,
+  "stake": 6.12,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "f1c980f857dd11d640f972dc5a5f09e3",
+    "sport": "basketball_nba",
+    "partido": "Orlando Magic vs Cleveland Cavaliers",
+    "sel": "Más de 216.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 216.5,
+    "cuota": 1.83,
+    "prob": 0.5575448721827483,
+    "commence": 1797466200.0,
     "resultado": null,
     "cierre_prob": null
    }
