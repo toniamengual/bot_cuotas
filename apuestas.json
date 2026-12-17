@@ -7132,8 +7132,8 @@
   "prob": 0.4753053165935113,
   "edge": 2.190643067604925,
   "stake": 4.76,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -4.76,
   "patas": [
    {
     "id": "e746cc4d682ab4de0e5f5f8d43e995c2",
@@ -7146,7 +7146,7 @@
     "cuota": 2.15,
     "prob": 0.4753053165935113,
     "commence": 1797469800.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.46730869863209823
    }
   ]
@@ -7159,8 +7159,8 @@
   "prob": 0.5575448721827483,
   "edge": 2.030711609442948,
   "stake": 6.12,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 5.08,
   "patas": [
    {
     "id": "f1c980f857dd11d640f972dc5a5f09e3",
@@ -7173,7 +7173,7 @@
     "cuota": 1.83,
     "prob": 0.5575448721827483,
     "commence": 1797466200.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": null
    }
   ]
