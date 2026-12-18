@@ -7177,5 +7177,32 @@
     "cierre_prob": null
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "William Hill",
+  "ts": 1797625409.091538,
+  "cuota": 1.95,
+  "prob": 0.5340814550670656,
+  "edge": 4.145883738077782,
+  "stake": 10.91,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3cecb31c2f804bcfeccaa6922b5fee91",
+    "sport": "basketball_nba",
+    "partido": "Toronto Raptors vs Golden State Warriors",
+    "sel": "Más de 223.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 223.5,
+    "cuota": 1.95,
+    "prob": 0.5340814550670656,
+    "commence": 1797639000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
