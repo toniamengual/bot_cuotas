@@ -7282,6 +7282,33 @@
     "prob": 0.3103103081707179,
     "commence": 1797787800.0,
     "resultado": null,
+    "cierre_prob": 0.3103103081707179
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1797711809.909627,
+  "cuota": 2.03,
+  "prob": 0.5058437718649232,
+  "edge": 2.686285688579404,
+  "stake": 6.52,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "757d17128db67ba3b3eb351149229ff8",
+    "sport": "soccer_spain_la_liga",
+    "partido": "Athletic Bilbao vs Real Betis",
+    "sel": "Athletic Bilbao",
+    "raw": "Athletic Bilbao",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.03,
+    "prob": 0.5058437718649232,
+    "commence": 1797883200.0,
+    "resultado": null,
     "cierre_prob": null
    }
   ]
