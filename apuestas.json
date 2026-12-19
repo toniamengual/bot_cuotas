@@ -7105,8 +7105,8 @@
   "prob": 0.27560734730081454,
   "edge": 3.3527552378054493,
   "stake": 3.05,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -3.05,
   "patas": [
    {
     "id": "96cbc54c1ea6c6e96fbd93cfab86b736",
@@ -7119,7 +7119,7 @@
     "cuota": 3.75,
     "prob": 0.27560734730081454,
     "commence": 1797624000.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.2750076560165518
    }
   ]
@@ -7186,8 +7186,8 @@
   "prob": 0.5340814550670656,
   "edge": 4.145883738077782,
   "stake": 10.91,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 10.36,
   "patas": [
    {
     "id": "3cecb31c2f804bcfeccaa6922b5fee91",
@@ -7200,6 +7200,33 @@
     "cuota": 1.95,
     "prob": 0.5340814550670656,
     "commence": 1797639000.0,
+    "resultado": "won",
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1797668609.111514,
+  "cuota": 4.0,
+  "prob": 0.25519777232189494,
+  "edge": 2.079108928757978,
+  "stake": 1.73,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "609b2e14389497dc5d19d823b8afba64",
+    "sport": "soccer_italy_serie_a",
+    "partido": "AS Roma vs Juventus",
+    "sel": "Juventus",
+    "raw": "Juventus",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.0,
+    "prob": 0.25519777232189494,
+    "commence": 1797709500.0,
     "resultado": null,
     "cierre_prob": null
    }
