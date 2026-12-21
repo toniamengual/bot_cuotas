@@ -7309,7 +7309,61 @@
     "prob": 0.5058437718649232,
     "commence": 1797883200.0,
     "resultado": null,
-    "cierre_prob": 0.5033650107645159
+    "cierre_prob": 0.5025515787133547
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Betsson",
+  "ts": 1797870214.403517,
+  "cuota": 1.86,
+  "prob": 0.5682264821624498,
+  "edge": 5.690125682215652,
+  "stake": 16.54,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "5cfb7d965de425be6f221c01d4fd4d36",
+    "sport": "basketball_nba",
+    "partido": "Brooklyn Nets vs Portland Trail Blazers",
+    "sel": "Menos de 221.5",
+    "raw": "Under",
+    "mercado": "totals",
+    "punto": 221.5,
+    "cuota": 1.86,
+    "prob": 0.5682264821624498,
+    "commence": 1797900000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Betsson",
+  "ts": 1797870215.354892,
+  "cuota": 1.86,
+  "prob": 0.5503600296679764,
+  "edge": 2.3669655182436022,
+  "stake": 6.88,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "1e66036661055475504803371bc82ec3",
+    "sport": "basketball_nba",
+    "partido": "Miami Heat vs Chicago Bulls",
+    "sel": "Menos de 235.5",
+    "raw": "Under",
+    "mercado": "totals",
+    "punto": 235.5,
+    "cuota": 1.86,
+    "prob": 0.5503600296679764,
+    "commence": 1797900000.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
