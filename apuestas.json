@@ -7390,6 +7390,114 @@
     "prob": 0.538729048169381,
     "commence": 1797966000.0,
     "resultado": null,
+    "cierre_prob": 0.5275772798242793
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Winamax",
+  "ts": 1797942209.938811,
+  "cuota": 2.5,
+  "prob": 0.40678723116653526,
+  "edge": 1.6968077916338142,
+  "stake": 2.83,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "862eccca9db3c338a499e5916b1d19ea",
+    "sport": "basketball_euroleague",
+    "partido": "ASVEL Lyon Villeurbanne vs FC Barcelona Bàsquet",
+    "sel": "ASVEL Lyon Villeurbanne",
+    "raw": "ASVEL Lyon Villeurbanne",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.5,
+    "prob": 0.40678723116653526,
+    "commence": 1797966000.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Betsson",
+  "ts": 1797942210.386225,
+  "cuota": 1.83,
+  "prob": 0.5823126085008355,
+  "edge": 6.5632073556529,
+  "stake": 19.77,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "96aba148fffa0868573aac962fceef19",
+    "sport": "basketball_euroleague",
+    "partido": "Žalgiris vs Valencia Basket",
+    "sel": "Más de 181.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 181.5,
+    "cuota": 1.83,
+    "prob": 0.5823126085008355,
+    "commence": 1798048800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "William Hill",
+  "ts": 1797942211.005331,
+  "cuota": 1.91,
+  "prob": 0.5487365770622532,
+  "edge": 4.808686218890368,
+  "stake": 13.21,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "b2e91ecafe82090962e66a687c054999",
+    "sport": "basketball_euroleague",
+    "partido": "Virtus Segafredo Bologna vs Real Madrid",
+    "sel": "Más de 185.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 185.5,
+    "cuota": 1.91,
+    "prob": 0.5487365770622532,
+    "commence": 1797967800.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1797942211.663896,
+  "cuota": 1.86,
+  "prob": 0.549532351320996,
+  "edge": 2.213017345705248,
+  "stake": 6.43,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "96aba148fffa0868573aac962fceef19",
+    "sport": "basketball_euroleague",
+    "partido": "Žalgiris vs Valencia Basket",
+    "sel": "Más de 182.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 182.5,
+    "cuota": 1.86,
+    "prob": 0.549532351320996,
+    "commence": 1798048800.0,
+    "resultado": null,
     "cierre_prob": null
    }
   ]
