@@ -7294,8 +7294,8 @@
   "prob": 0.5058437718649232,
   "edge": 2.686285688579404,
   "stake": 6.52,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 6.72,
   "patas": [
    {
     "id": "757d17128db67ba3b3eb351149229ff8",
@@ -7308,7 +7308,7 @@
     "cuota": 2.03,
     "prob": 0.5058437718649232,
     "commence": 1797883200.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.5025515787133547
    }
   ]
@@ -7321,8 +7321,8 @@
   "prob": 0.5682264821624498,
   "edge": 5.690125682215652,
   "stake": 16.54,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 14.22,
   "patas": [
    {
     "id": "5cfb7d965de425be6f221c01d4fd4d36",
@@ -7335,7 +7335,7 @@
     "cuota": 1.86,
     "prob": 0.5682264821624498,
     "commence": 1797900000.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": null
    }
   ]
@@ -7348,8 +7348,8 @@
   "prob": 0.5503600296679764,
   "edge": 2.3669655182436022,
   "stake": 6.88,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -6.88,
   "patas": [
    {
     "id": "1e66036661055475504803371bc82ec3",
@@ -7362,8 +7362,35 @@
     "cuota": 1.86,
     "prob": 0.5503600296679764,
     "commence": 1797900000.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.5032645758660826
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "888sport",
+  "ts": 1797927827.879158,
+  "cuota": 1.91,
+  "prob": 0.538729048169381,
+  "edge": 2.8972482003517763,
+  "stake": 7.96,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "fefcc68daf077b1c22ba86778802d7a4",
+    "sport": "basketball_euroleague",
+    "partido": "FC Bayern München vs Olympiacos",
+    "sel": "Menos de 168.5",
+    "raw": "Under",
+    "mercado": "totals",
+    "punto": 168.5,
+    "cuota": 1.91,
+    "prob": 0.538729048169381,
+    "commence": 1797966000.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
