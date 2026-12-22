@@ -7501,5 +7501,59 @@
     "cierre_prob": 0.5113268158321713
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "888sport",
+  "ts": 1797971011.447043,
+  "cuota": 2.0,
+  "prob": 0.5739387007210272,
+  "edge": 14.78774014420543,
+  "stake": 30.0,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "579feb8412bfc62b1689f8f81b86796d",
+    "sport": "basketball_nba",
+    "partido": "Golden State Warriors vs Dallas Mavericks",
+    "sel": "Golden State Warriors",
+    "raw": "Golden State Warriors",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.0,
+    "prob": 0.5739387007210272,
+    "commence": 1797997200.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1797971012.248389,
+  "cuota": 1.91,
+  "prob": 0.5839539771212618,
+  "edge": 11.535209630161013,
+  "stake": 30.0,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "579feb8412bfc62b1689f8f81b86796d",
+    "sport": "basketball_nba",
+    "partido": "Golden State Warriors vs Dallas Mavericks",
+    "sel": "Más de 224.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 224.5,
+    "cuota": 1.91,
+    "prob": 0.5839539771212618,
+    "commence": 1797997200.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
