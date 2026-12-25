@@ -7606,7 +7606,34 @@
     "prob": 0.249544155913734,
     "commence": 1798297200.0,
     "resultado": null,
-    "cierre_prob": 0.25068599690545823
+    "cierre_prob": 0.2518794017725651
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798215809.834205,
+  "cuota": 2.95,
+  "prob": 0.35200266603476743,
+  "edge": 3.8407864802564085,
+  "stake": 4.92,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "79dcbbbd67ed17ef1ca23339107867dc",
+    "sport": "soccer_efl_champ",
+    "partido": "Preston North End vs Derby County",
+    "sel": "Derby County",
+    "raw": "Derby County",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.95,
+    "prob": 0.35200266603476743,
+    "commence": 1798297200.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
