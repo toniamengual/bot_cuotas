@@ -7582,5 +7582,32 @@
     "cierre_prob": 0.5609257489123998
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798187010.38743,
+  "cuota": 4.1,
+  "prob": 0.249544155913734,
+  "edge": 2.3131039246309326,
+  "stake": 1.87,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "8e5dc78d8cc905482fadfab96edc31c3",
+    "sport": "soccer_efl_champ",
+    "partido": "Charlton Athletic vs Southampton",
+    "sel": "Charlton Athletic",
+    "raw": "Charlton Athletic",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.1,
+    "prob": 0.249544155913734,
+    "commence": 1798297200.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
