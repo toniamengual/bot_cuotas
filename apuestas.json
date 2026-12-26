@@ -7564,8 +7564,8 @@
   "prob": 0.5636331891581063,
   "edge": 4.835773183407777,
   "stake": 14.06,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 12.09,
   "patas": [
    {
     "id": "2b7218aa25cf98318a40e6f2469a5c5d",
@@ -7578,7 +7578,7 @@
     "cuota": 1.86,
     "prob": 0.5636331891581063,
     "commence": 1798246800.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.5609257489123998
    }
   ]
@@ -7606,7 +7606,7 @@
     "prob": 0.249544155913734,
     "commence": 1798297200.0,
     "resultado": null,
-    "cierre_prob": 0.24988103995010827
+    "cierre_prob": 0.24730722858551898
    }
   ]
  },
@@ -7633,7 +7633,34 @@
     "prob": 0.35200266603476743,
     "commence": 1798297200.0,
     "resultado": null,
-    "cierre_prob": 0.34584363181768857
+    "cierre_prob": 0.35353808183372765
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798273410.174509,
+  "cuota": 3.25,
+  "prob": 0.3165813312734404,
+  "edge": 2.888932663868138,
+  "stake": 3.21,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "3b30b37910c1a84cb509453cb81d898d",
+    "sport": "soccer_efl_champ",
+    "partido": "Stoke City vs Wrexham AFC",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.25,
+    "prob": 0.3165813312734404,
+    "commence": 1798297200.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
