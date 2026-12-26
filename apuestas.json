@@ -7606,7 +7606,7 @@
     "prob": 0.249544155913734,
     "commence": 1798297200.0,
     "resultado": null,
-    "cierre_prob": 0.24730722858551898
+    "cierre_prob": 0.24736479528088606
    }
   ]
  },
@@ -7633,7 +7633,7 @@
     "prob": 0.35200266603476743,
     "commence": 1798297200.0,
     "resultado": null,
-    "cierre_prob": 0.35353808183372765
+    "cierre_prob": 0.3518792247852633
    }
   ]
  },
@@ -7659,6 +7659,33 @@
     "cuota": 3.25,
     "prob": 0.3165813312734404,
     "commence": 1798297200.0,
+    "resultado": null,
+    "cierre_prob": 0.3163616183949705
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798287810.365598,
+  "cuota": 2.2,
+  "prob": 0.4706230091323365,
+  "edge": 3.5370620091140337,
+  "stake": 7.37,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "4ef09d78018f0bcc1c0d7365760e00a8",
+    "sport": "soccer_efl_champ",
+    "partido": "Sheffield United vs Middlesbrough",
+    "sel": "Middlesbrough",
+    "raw": "Middlesbrough",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.2,
+    "prob": 0.4706230091323365,
+    "commence": 1798288200.0,
     "resultado": null,
     "cierre_prob": null
    }
