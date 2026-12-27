@@ -7714,6 +7714,33 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
+    "cierre_prob": 0.286619783746289
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1798388608.267198,
+  "cuota": 4.15,
+  "prob": 0.25360690522398815,
+  "edge": 5.246865667955092,
+  "stake": 4.16,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "5b74cd66d034e40568553b0e702b69f1",
+    "sport": "soccer_epl",
+    "partido": "Manchester United vs Nottingham Forest",
+    "sel": "Nottingham Forest",
+    "raw": "Nottingham Forest",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.15,
+    "prob": 0.25360690522398815,
+    "commence": 1798389000.0,
+    "resultado": null,
     "cierre_prob": null
    }
   ]
