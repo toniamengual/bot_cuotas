@@ -7690,5 +7690,32 @@
     "cierre_prob": null
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798374220.939008,
+  "cuota": 3.6,
+  "prob": 0.2861604733103142,
+  "edge": 3.017770391713115,
+  "stake": 2.9,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "99af2e7079e930122d2be1d425da4bb7",
+    "sport": "soccer_efl_champ",
+    "partido": "Burnley vs Lincoln City",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.6,
+    "prob": 0.2861604733103142,
+    "commence": 1798573500.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
