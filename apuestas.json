@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.286619783746289
+    "cierre_prob": 0.2835320150100138
    }
   ]
  },
@@ -7726,8 +7726,8 @@
   "prob": 0.25360690522398815,
   "edge": 5.246865667955092,
   "stake": 4.16,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -4.16,
   "patas": [
    {
     "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -7740,6 +7740,33 @@
     "cuota": 4.15,
     "prob": 0.25360690522398815,
     "commence": 1798389000.0,
+    "resultado": "lost",
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "LeoVegas (SE)",
+  "ts": 1798403017.479571,
+  "cuota": 4.1,
+  "prob": 0.2514032199695813,
+  "edge": 3.075320187528341,
+  "stake": 2.48,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "da614c397d7e606863247ea98b998b13",
+    "sport": "soccer_efl_champ",
+    "partido": "Birmingham City vs Cardiff City",
+    "sel": "Cardiff City",
+    "raw": "Cardiff City",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.1,
+    "prob": 0.2514032199695813,
+    "commence": 1798574400.0,
     "resultado": null,
     "cierre_prob": null
    }
