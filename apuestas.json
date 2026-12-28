@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2835320150100138
+    "cierre_prob": 0.2843894635561901
    }
   ]
  },
@@ -7768,7 +7768,7 @@
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.2497016405313506
    }
   ]
  }
