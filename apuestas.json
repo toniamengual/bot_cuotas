@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2886037421026341
+    "cierre_prob": 0.2873346167571241
    }
   ]
  },
@@ -7768,7 +7768,7 @@
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
     "resultado": null,
-    "cierre_prob": 0.25398730474046144
+    "cierre_prob": 0.251929702417657
    }
   ]
  },
@@ -7795,7 +7795,7 @@
     "prob": 0.28786286595152893,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2886037421026341
+    "cierre_prob": 0.2873346167571241
    }
   ]
  },
@@ -7821,6 +7821,142 @@
     "cuota": 1.86,
     "prob": 0.562197358524064,
     "commence": 1798506600.0,
+    "resultado": null,
+    "cierre_prob": 0.5595826364717293
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Winamax",
+  "ts": 1798489407.129117,
+  "cuota": 2.2,
+  "prob": 0.4649833407238635,
+  "edge": 2.296334959249968,
+  "stake": 4.78,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "884cced3f061e6b9d7e04417b0efb68a",
+    "sport": "basketball_euroleague",
+    "partido": "KK Partizan NIS vs Žalgiris",
+    "sel": "Žalgiris",
+    "raw": "Žalgiris",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.2,
+    "prob": 0.4649833407238635,
+    "commence": 1798573500.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Winamax",
+  "ts": 1798489407.545273,
+  "cuota": 1.64,
+  "prob": 0.6167871822126684,
+  "edge": 1.1530978828776073,
+  "stake": 4.5,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "0cda7990f86a6e800ba4b37f779cd4a7",
+    "sport": "basketball_euroleague",
+    "partido": "Fenerbahce SK vs Panathinaikos",
+    "sel": "Fenerbahce SK",
+    "raw": "Fenerbahce SK",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.64,
+    "prob": 0.6167871822126684,
+    "commence": 1798566300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "doble",
+  "casa": "Winamax",
+  "ts": 1798489408.010911,
+  "cuota": 3.61,
+  "prob": 0.2867957645009048,
+  "edge": 3.533270984826631,
+  "stake": 1.69,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "884cced3f061e6b9d7e04417b0efb68a",
+    "sport": "basketball_euroleague",
+    "partido": "KK Partizan NIS vs Žalgiris",
+    "sel": "Žalgiris",
+    "raw": "Žalgiris",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.2,
+    "prob": 0.4649833407238635,
+    "commence": 1798573500.0,
+    "resultado": null,
+    "cierre_prob": null
+   },
+   {
+    "id": "0cda7990f86a6e800ba4b37f779cd4a7",
+    "sport": "basketball_euroleague",
+    "partido": "Fenerbahce SK vs Panathinaikos",
+    "sel": "Fenerbahce SK",
+    "raw": "Fenerbahce SK",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.64,
+    "prob": 0.6167871822126684,
+    "commence": 1798566300.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
+ },
+ {
+  "tipo": "doble",
+  "casa": "Winamax",
+  "ts": 1798489408.010945,
+  "cuota": 3.28,
+  "prob": 0.3119318345652371,
+  "edge": 2.3136417373977647,
+  "stake": 1.27,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "884cced3f061e6b9d7e04417b0efb68a",
+    "sport": "basketball_euroleague",
+    "partido": "KK Partizan NIS vs Žalgiris",
+    "sel": "Žalgiris",
+    "raw": "Žalgiris",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 2.2,
+    "prob": 0.4649833407238635,
+    "commence": 1798573500.0,
+    "resultado": null,
+    "cierre_prob": null
+   },
+   {
+    "id": "b300497fe14bab13c503f9fd2dab7dc0",
+    "sport": "basketball_euroleague",
+    "partido": "Saski Baskonia vs Valencia Basket",
+    "sel": "Valencia Basket",
+    "raw": "Valencia Basket",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 1.49,
+    "prob": 0.6708451835707421,
+    "commence": 1798572600.0,
     "resultado": null,
     "cierre_prob": null
    }
