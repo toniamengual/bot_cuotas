@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.28786286595152893
+    "cierre_prob": 0.2886037421026341
    }
   ]
  },
@@ -7768,7 +7768,7 @@
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
     "resultado": null,
-    "cierre_prob": 0.24937497006745477
+    "cierre_prob": 0.25398730474046144
    }
   ]
  },
@@ -7794,6 +7794,33 @@
     "cuota": 3.55,
     "prob": 0.28786286595152893,
     "commence": 1798573500.0,
+    "resultado": null,
+    "cierre_prob": 0.2886037421026341
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Betsson",
+  "ts": 1798475011.080669,
+  "cuota": 1.86,
+  "prob": 0.562197358524064,
+  "edge": 4.56870868547592,
+  "stake": 13.28,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "c8af0d9a043ca46ba977a5446546b950",
+    "sport": "basketball_nba",
+    "partido": "Boston Celtics vs Cleveland Cavaliers",
+    "sel": "Más de 220.5",
+    "raw": "Over",
+    "mercado": "totals",
+    "punto": 220.5,
+    "cuota": 1.86,
+    "prob": 0.562197358524064,
+    "commence": 1798506600.0,
     "resultado": null,
     "cierre_prob": null
    }
