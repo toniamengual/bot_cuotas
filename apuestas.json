@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2868480723337073
+    "cierre_prob": 0.28938325668487314
    }
   ]
  },
@@ -7768,7 +7768,7 @@
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
     "resultado": null,
-    "cierre_prob": 0.27146577218491985
+    "cierre_prob": 0.2764777857974256
    }
   ]
  },
@@ -7795,7 +7795,7 @@
     "prob": 0.28786286595152893,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2868480723337073
+    "cierre_prob": 0.28938325668487314
    }
   ]
  },
@@ -7849,7 +7849,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.4395770023795083
+    "cierre_prob": 0.4484967697209959
    }
   ]
  },
@@ -7876,7 +7876,7 @@
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
     "resultado": null,
-    "cierre_prob": 0.6193328522319351
+    "cierre_prob": 0.6541463149483907
    }
   ]
  },
@@ -7903,7 +7903,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.4395770023795083
+    "cierre_prob": 0.4484967697209959
    },
    {
     "id": "0cda7990f86a6e800ba4b37f779cd4a7",
@@ -7917,7 +7917,7 @@
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
     "resultado": null,
-    "cierre_prob": 0.6193328522319351
+    "cierre_prob": 0.6541463149483907
    }
   ]
  },
@@ -7944,7 +7944,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.4395770023795083
+    "cierre_prob": 0.4484967697209959
    },
    {
     "id": "b300497fe14bab13c503f9fd2dab7dc0",
@@ -7958,7 +7958,34 @@
     "prob": 0.6708451835707421,
     "commence": 1798572600.0,
     "resultado": null,
-    "cierre_prob": 0.6649354669528725
+    "cierre_prob": 0.6439094288871813
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "William Hill",
+  "ts": 1798561417.338075,
+  "cuota": 1.95,
+  "prob": 0.5246613105467784,
+  "edge": 2.3089555566218056,
+  "stake": 6.08,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "8ff0ddaa3bc2eb1acfb6044f4c568595",
+    "sport": "basketball_euroleague",
+    "partido": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+    "sel": "Menos de 175.5",
+    "raw": "Under",
+    "mercado": "totals",
+    "punto": 175.5,
+    "cuota": 1.95,
+    "prob": 0.5246613105467784,
+    "commence": 1798570800.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
