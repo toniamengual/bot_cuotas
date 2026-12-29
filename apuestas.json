@@ -7714,7 +7714,7 @@
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2873346167571241
+    "cierre_prob": 0.2845567529866805
    }
   ]
  },
@@ -7768,7 +7768,7 @@
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
     "resultado": null,
-    "cierre_prob": 0.251929702417657
+    "cierre_prob": 0.26355398695181126
    }
   ]
  },
@@ -7795,7 +7795,7 @@
     "prob": 0.28786286595152893,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": 0.2873346167571241
+    "cierre_prob": 0.2845567529866805
    }
   ]
  },
@@ -7807,8 +7807,8 @@
   "prob": 0.562197358524064,
   "edge": 4.56870868547592,
   "stake": 13.28,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 11.42,
   "patas": [
    {
     "id": "c8af0d9a043ca46ba977a5446546b950",
@@ -7821,7 +7821,7 @@
     "cuota": 1.86,
     "prob": 0.562197358524064,
     "commence": 1798506600.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.5595826364717293
    }
   ]
@@ -7849,7 +7849,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.44293196503375226
    }
   ]
  },
@@ -7876,7 +7876,7 @@
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.6198458985937584
    }
   ]
  },
@@ -7903,7 +7903,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.44293196503375226
    },
    {
     "id": "0cda7990f86a6e800ba4b37f779cd4a7",
@@ -7917,7 +7917,7 @@
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.6198458985937584
    }
   ]
  },
@@ -7944,7 +7944,7 @@
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.44293196503375226
    },
    {
     "id": "b300497fe14bab13c503f9fd2dab7dc0",
@@ -7958,7 +7958,7 @@
     "prob": 0.6708451835707421,
     "commence": 1798572600.0,
     "resultado": null,
-    "cierre_prob": null
+    "cierre_prob": 0.6635755431507011
    }
   ]
  }
