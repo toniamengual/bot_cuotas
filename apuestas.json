@@ -7699,8 +7699,8 @@
   "prob": 0.2861604733103142,
   "edge": 3.017770391713115,
   "stake": 2.9,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.9,
   "patas": [
    {
     "id": "99af2e7079e930122d2be1d425da4bb7",
@@ -7713,7 +7713,7 @@
     "cuota": 3.6,
     "prob": 0.2861604733103142,
     "commence": 1798573500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.28938325668487314
    }
   ]
@@ -7753,8 +7753,8 @@
   "prob": 0.2514032199695813,
   "edge": 3.075320187528341,
   "stake": 2.48,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 7.69,
   "patas": [
    {
     "id": "da614c397d7e606863247ea98b998b13",
@@ -7767,7 +7767,7 @@
     "cuota": 4.1,
     "prob": 0.2514032199695813,
     "commence": 1798574400.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.2764777857974256
    }
   ]
@@ -7780,8 +7780,8 @@
   "prob": 0.28786286595152893,
   "edge": 2.1913174127927704,
   "stake": 2.15,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -2.15,
   "patas": [
    {
     "id": "99af2e7079e930122d2be1d425da4bb7",
@@ -7794,7 +7794,7 @@
     "cuota": 3.55,
     "prob": 0.28786286595152893,
     "commence": 1798573500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.28938325668487314
    }
   ]
@@ -7834,8 +7834,8 @@
   "prob": 0.4649833407238635,
   "edge": 2.296334959249968,
   "stake": 4.78,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -4.78,
   "patas": [
    {
     "id": "884cced3f061e6b9d7e04417b0efb68a",
@@ -7848,7 +7848,7 @@
     "cuota": 2.2,
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.4484967697209959
    }
   ]
@@ -7861,8 +7861,8 @@
   "prob": 0.6167871822126684,
   "edge": 1.1530978828776073,
   "stake": 4.5,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "ganada",
+  "beneficio": 2.88,
   "patas": [
    {
     "id": "0cda7990f86a6e800ba4b37f779cd4a7",
@@ -7875,7 +7875,7 @@
     "cuota": 1.64,
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.6541463149483907
    }
   ]
@@ -7888,8 +7888,8 @@
   "prob": 0.2867957645009048,
   "edge": 3.533270984826631,
   "stake": 1.69,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -1.69,
   "patas": [
    {
     "id": "884cced3f061e6b9d7e04417b0efb68a",
@@ -7902,7 +7902,7 @@
     "cuota": 2.2,
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.4484967697209959
    },
    {
@@ -7916,7 +7916,7 @@
     "cuota": 1.64,
     "prob": 0.6167871822126684,
     "commence": 1798566300.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.6541463149483907
    }
   ]
@@ -7929,8 +7929,8 @@
   "prob": 0.3119318345652371,
   "edge": 2.3136417373977647,
   "stake": 1.27,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -1.27,
   "patas": [
    {
     "id": "884cced3f061e6b9d7e04417b0efb68a",
@@ -7943,7 +7943,7 @@
     "cuota": 2.2,
     "prob": 0.4649833407238635,
     "commence": 1798573500.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": 0.4484967697209959
    },
    {
@@ -7957,7 +7957,7 @@
     "cuota": 1.49,
     "prob": 0.6708451835707421,
     "commence": 1798572600.0,
-    "resultado": null,
+    "resultado": "won",
     "cierre_prob": 0.6439094288871813
    }
   ]
@@ -7970,8 +7970,8 @@
   "prob": 0.5246613105467784,
   "edge": 2.3089555566218056,
   "stake": 6.08,
-  "estado": "pendiente",
-  "beneficio": null,
+  "estado": "perdida",
+  "beneficio": -6.08,
   "patas": [
    {
     "id": "8ff0ddaa3bc2eb1acfb6044f4c568595",
@@ -7984,7 +7984,7 @@
     "cuota": 1.95,
     "prob": 0.5246613105467784,
     "commence": 1798570800.0,
-    "resultado": null,
+    "resultado": "lost",
     "cierre_prob": null
    }
   ]
