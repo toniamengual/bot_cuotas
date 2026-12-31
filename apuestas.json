@@ -7988,5 +7988,32 @@
     "cierre_prob": null
    }
   ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Marathon Bet",
+  "ts": 1798748606.056871,
+  "cuota": 4.8,
+  "prob": 0.21621953248998693,
+  "edge": 3.7853755951937185,
+  "stake": 2.49,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "c56867f3f674ea9250a42bfb53903091",
+    "sport": "soccer_italy_serie_a",
+    "partido": "Monza vs AC Milan",
+    "sel": "Monza",
+    "raw": "Monza",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 4.8,
+    "prob": 0.21621953248998693,
+    "commence": 1798919100.0,
+    "resultado": null,
+    "cierre_prob": null
+   }
+  ]
  }
 ]
