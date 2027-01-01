@@ -8012,7 +8012,34 @@
     "prob": 0.21621953248998693,
     "commence": 1798919100.0,
     "resultado": null,
-    "cierre_prob": 0.2204835207124387
+    "cierre_prob": 0.22112035341838307
+   }
+  ]
+ },
+ {
+  "tipo": "simple",
+  "casa": "Winamax",
+  "ts": 1798820607.472903,
+  "cuota": 3.75,
+  "prob": 0.26959759787076343,
+  "edge": 1.09909920153628,
+  "stake": 1.0,
+  "estado": "pendiente",
+  "beneficio": null,
+  "patas": [
+   {
+    "id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
+    "sport": "soccer_epl",
+    "partido": "Nottingham Forest vs Fulham",
+    "sel": "Empate",
+    "raw": "Draw",
+    "mercado": "h2h",
+    "punto": null,
+    "cuota": 3.75,
+    "prob": 0.26959759787076343,
+    "commence": 1798902000.0,
+    "resultado": null,
+    "cierre_prob": null
    }
   ]
  }
